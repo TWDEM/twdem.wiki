@@ -10,7 +10,7 @@ newsflash template 修改事宜
 1）https://3.bp.blogspot.com/-Yw8BIuvwoSQ/VsjkCIMoltI/AAAAAAAAC4c/s55PW6xEKn0/s1600-r/nth.png
 2）https://2.bp.blogspot.com/-IO-XEI1LgEs/VmPNKFp0BhI/AAAAAAAACOg/_JrYHMBXV5w/s1600-r/nothumb.jpg
 無圖文章置換 width: 725px; height: 477px;
-new image : https://i.imgur.com/VGJWGE3.png
+new image : https://i.imgur.com/gkfv4Mx.png  
 
 3）banner 與主標
 

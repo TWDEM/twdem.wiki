@@ -32,6 +32,7 @@ xml 文件中原本出現 http:// 檢查是否能代換成 https://
 這樣𠩤本網站文章的連結會全部從 http:// 變成 https://
 
 
+
 無圖之圖片檔更換
 
 ![](https://i.imgur.com/gkfv4Mx.png)
@@ -43,9 +44,18 @@ banner 與主標（待辦）
 7. SEO 優化
 ![SEO](https://i.imgur.com/LVMLpDX.png)
 
+8. 行動服務（手機版）調整
+因為現已採用響應式設計模版（Responsive desgin），其可支援各種尺寸的螢幕大小，故在 blogger 後台的「主題」行動服務部份，可直接選用
+－「在行動裝置上顯示電腦版主題」此選項，而不必採用 blogger 另外提供的行動版主題。
+
+![](https://i.imgur.com/cMdQp6i.png)
+
+
+
 ## 二、Cloudflare 設定
 因 blogger 對於使用自定網域名並未支援 https 安全連線，故需多做此道手續，一方面配合瀏覧器加強安全連線的政策，一方面保護訪客用戶安裝。
 請直接參考本篇：[BLOGGER 自訂網址套用 CLOUDFLARE FLEXIBLE SSL 設定全流程](https://www.techcoke.com/2017/01/blogger-cloudflare-flexible-ssl-https-step.html)
 
-因已在「步驟一」完成主題模版檔案 xml 內容中的相關文章網址調整，故利用　https 已大多正常，除部份老舊文章中的圖片或對外連結仍然透過 http:// 的不安全方式取得
+因已在「步驟一」完成主題模版檔案 xml 內容中的相關文章網址調整，故利用　https 已大多正常，但有部份老舊文章中的圖片或對外連結仍然透過 http:// 的不安全方式取得，這我也沒辦法囉
 
+![](https://i.imgur.com/Pq0WZ3e.png)

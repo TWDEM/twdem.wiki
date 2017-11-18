@@ -58,7 +58,7 @@ xml 文件中原本出現 http:// 檢查是否能代換成 https://
 與原本的網站相比，不管任何螢幕尺寸大小，新主題皆可自動伸縮調整版型圖片，提供讀者最適閱讀環境
 ![](https://i.imgur.com/17hcGFr.png)
 ![](https://i.imgur.com/8uZpUpI.png)
-![](https://i.imgur.com/lum5Igt.png)
+![](https://i.imgur.com/KxlfnhK.png)
 
 ## 二、Cloudflare 設定
 

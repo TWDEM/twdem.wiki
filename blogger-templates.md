@@ -2,6 +2,7 @@ newsflash template 修改事宜
 作一下記錄，免得自己也忘掉 XD
 
 ## 一、Template  blogger 主題改造
+
 1. key word search "free blogger template", "free blogger theme", "responsive theme"
 
 2. 挑選中意的模版，下載安裝測試看看
@@ -32,27 +33,35 @@ xml 文件中原本出現 http:// 檢查是否能代換成 https://
 這樣𠩤本網站文章的連結會全部從 http:// 變成 https://
 
 
+無圖之圖片檔更換，要直接改 xml 
 
-無圖之圖片檔更換
-
+![](http://3.bp.blogspot.com/-Yw8BIuvwoSQ/VsjkCIMoltI/AAAAAAAAC4c/s55PW6xEKn0/s1600-r/nth.png) 
 ![](https://i.imgur.com/gkfv4Mx.png)
 
-banner 與主標（待辦）
+6. [privacy badger](https://www.eff.org/privacybadger) 檢查（盡量把　template 當中不明不必要的網站連結與追蹤器拿掉，但可惡的 google , facebook 無所不在
 
-6. privacy badger 檢查（盡量把　template 當中不明不必要的網站連結與追蹤器拿掉，但可惡的 google , facebook 無所不在
+![](https://i.imgur.com/WO7s5EP.png)
 
-7. SEO 優化
+![](https://i.imgur.com/wbJYNWu.png)
+
+
+7. SEO 優化:可直接在後台「設定」=> 「搜尋偏好設定」輸入關鍵字或民主平台重要資訊，以提高 organic search 訪客
+
 ![SEO](https://i.imgur.com/LVMLpDX.png)
 
 8. 行動服務（手機版）調整
-因為現已採用響應式設計模版（Responsive desgin），其可支援各種尺寸的螢幕大小，故在 blogger 後台的「主題」行動服務部份，可直接選用
+因為現已採用響應式設計模版（Responsive design），其可支援各種尺寸的螢幕大小，故在 blogger 後台的「主題」行動服務部份，可直接選用
 －「在行動裝置上顯示電腦版主題」此選項，而不必採用 blogger 另外提供的行動版主題。
 
 ![](https://i.imgur.com/cMdQp6i.png)
 
-
+與原本的網站相比，不管任何螢幕尺寸大小，新主題皆可自動伸縮調整版型圖片，提供讀者最適閱讀環境
+![](https://i.imgur.com/17hcGFr.png)
+![](https://i.imgur.com/8uZpUpI.png)
+![](https://i.imgur.com/lum5Igt.png)
 
 ## 二、Cloudflare 設定
+
 因 blogger 對於使用自定網域名並未支援 https 安全連線，故需多做此道手續，一方面配合瀏覧器加強安全連線的政策，一方面保護訪客用戶安裝。
 請直接參考本篇：[BLOGGER 自訂網址套用 CLOUDFLARE FLEXIBLE SSL 設定全流程](https://www.techcoke.com/2017/01/blogger-cloudflare-flexible-ssl-https-step.html)
 

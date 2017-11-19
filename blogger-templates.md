@@ -20,11 +20,11 @@ newsflash template 修改事宜
 
 ![back_up](https://i.imgur.com/Rmt8Ewi.png)
 
-![editor](https://i.imgur.com/undefined.png) 
+![](https://i.imgur.com/undefined.png) 
 
-template　會有點雜亂，因為其雜夾了 CSS, javascript, html (有時候網路上的「免費」主題模版，會另有付費版。除了功能強化外，主要差別可能在原作者會把免費版中的重要 js 程式碼加密，讓人無法任意“偷取”“複製”或“刪除”)
+template　主題會有點雜亂，因為這支 xml 檔案雜夾了 CSS, javascript, html (有時候網路上一支主題模版，會同時另有免費與付費版。後者除了功能強化外，主要差別可能在原作者會把免費版中的重要 js 程式碼加密，讓人無法任意“偷取”“複製”或“刪除”)
 
-因擔心加密的程式碼中不安全或奇怪的東西，所以還是花了10美元買了付費版的主題（這個價位還蠻佛心的）。大約修改的地方是：
+因擔心加密的程式碼中雜有不安全或奇怪的東西，所以還是花了10美元買了付費版的主題（這個價位還蠻佛心的）。這回大約修改的地方是：
 
 - 1). xml 文件中原本出現 http:// 檢查是否能代換成 https://
 文章連結　http 改成 https : 主要是把表頭`<head></head> `之中的
@@ -47,7 +47,7 @@ template　會有點雜亂，因為其雜夾了 CSS, javascript, html (有時候
 
 ![](https://i.imgur.com/wbJYNWu.png)
 
-以上大約是修改 xml 過程一些要注意的地方，其實並不困難，因為最難的地方別人已經代為做好了。
+以上大約是修改 xml 過程一些要注意的地方，其實並不困難，因為最難的地方別人（模版主題原設計者）已經代為做好了。
 
 6. SEO 優化:可直接在後台「設定」=> 「搜尋偏好設定」輸入關鍵字或民主平台重要資訊，以提高 organic search 訪客
 
@@ -66,11 +66,10 @@ template　會有點雜亂，因為其雜夾了 CSS, javascript, html (有時候
 
 ## 二、Cloudflare 設定
 
-因 blogger 對於使用自定網域名並未支援 https 安全連線，故需多做此道手續，一方面配合瀏覧器加強安全連線的政策，一方面保護訪客用戶安全。
-請直接參考本篇：[BLOGGER 自訂網址套用 CLOUDFLARE FLEXIBLE SSL 設定全流程](https://www.techcoke.com/2017/01/blogger-cloudflare-flexible-ssl-https-step.html)
+因 google blogger 對使用自定網域名並未支援 https 安全連線，故需多做此道手續，一方面配合瀏覧器加強安全連線的政策，一方面保護訪客用戶安全。請直接參考本篇：[BLOGGER 自訂網址套用 CLOUDFLARE FLEXIBLE SSL 設定全流程](https://www.techcoke.com/2017/01/blogger-cloudflare-flexible-ssl-https-step.html)
 
-因已在「步驟一」完成主題模版檔案 xml 內容中的相關文章網址調整，故利用　https 已大多正常，但有部份老舊文章中的圖片或對外連結仍然透過 http:// 的不安全方式取得，這我也沒辦法囉
+因已在「步驟一」完成主題模版檔案 xml 內容中的相關文章網址調整，故原資料中的文章舊檔連結已改成 https ，但有部份老舊文章中的圖片或對外連結仍然透過 http:// 的不安全方式取得，這我也沒辦法囉╮(－_－)╭ 
 
 ![](https://i.imgur.com/Pq0WZ3e.png)
 
-[註] 若採用 cloudflare　已把域名 DNS 從 godaddy 轉由 cloudflare　代管，所以未來若有需要修改 dns record, 則要在 cloudflare 處做變動。　
+[註] 若因採用 cloudflare，則會把域名 DNS 從 godaddy 轉由 cloudflare　代管，故未來若有需要修改 dns record, 則要在 cloudflare 處做變動。　
